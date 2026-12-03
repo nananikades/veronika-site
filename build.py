@@ -27,7 +27,7 @@ INSTAGRAM = "nananika.photographer"
 TIKTOK = "nananika.photographer"
 WHATSAPP = ""  # номер в формате 77001234567; пока пусто, кнопка WhatsApp скрыта
 # Сезонный баннер на главной. Чтобы убрать, поставьте SHOW_BANNER = False.
-SHOW_BANNER = True
+SHOW_BANNER = False
 
 # Адрес сайта в интернете: нужен для поисковиков (canonical, sitemap, превью ссылок)
 SITE_URL = "https://nananika.vercel.app"
